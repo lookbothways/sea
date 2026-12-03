@@ -1,80 +1,8 @@
 {
  "station": "Port Cardigan",
  "id": "0489",
- "fetched": "2026-12-01T21:25:25.375Z",
+ "fetched": "2026-12-03T02:33:48.191Z",
  "events": [
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-01T00:24:32",
-   "IsApproximateTime": false,
-   "Height": 3.821019917220368,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-01T00:00:00"
-  },
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-01T06:55:15.833",
-   "IsApproximateTime": false,
-   "Height": 1.7200110542661196,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-01T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-01T12:54:24",
-   "IsApproximateTime": false,
-   "Height": 3.99303990243795,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-01T00:00:00"
-  },
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-01T19:37:28.317",
-   "IsApproximateTime": false,
-   "Height": 1.6721761473129704,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-01T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-02T01:33:52",
-   "IsApproximateTime": false,
-   "Height": 3.6347278772516654,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-02T00:00:00"
-  },
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-02T07:56:25",
-   "IsApproximateTime": false,
-   "Height": 1.8481176783381537,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-02T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-02T14:06:56",
-   "IsApproximateTime": false,
-   "Height": 3.852746786138591,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-02T00:00:00"
-  },
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-02T20:40:15",
-   "IsApproximateTime": false,
-   "Height": 1.7460047424048333,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-02T00:00:00"
-  },
   {
    "EventType": "HighWater",
    "DateTime": "2026-12-03T02:47:37.067",
@@ -245,6 +173,78 @@
    "IsApproximateHeight": false,
    "Filtered": false,
    "Date": "2026-12-07T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2026-12-08T01:34:05",
+   "IsApproximateTime": false,
+   "Height": 1.3766424136001336,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-08T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-08T06:57:08",
+   "IsApproximateTime": false,
+   "Height": 4.271655646456756,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-08T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2026-12-08T13:55:43.333",
+   "IsApproximateTime": false,
+   "Height": 1.3571448803316268,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-08T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-08T19:15:13.533",
+   "IsApproximateTime": false,
+   "Height": 4.200550698355211,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-08T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2026-12-09T02:15:05",
+   "IsApproximateTime": false,
+   "Height": 1.3354678660868085,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-09T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-09T07:33:19.2",
+   "IsApproximateTime": false,
+   "Height": 4.346210244951961,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-09T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2026-12-09T14:37:51.667",
+   "IsApproximateTime": false,
+   "Height": 1.3195481437779089,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-09T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-09T19:50:27.9",
+   "IsApproximateTime": false,
+   "Height": 4.215389549179289,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-09T00:00:00"
   }
  ]
 }
