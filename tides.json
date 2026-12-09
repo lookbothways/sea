@@ -1,44 +1,8 @@
 {
  "station": "Port Cardigan",
  "id": "0489",
- "fetched": "2026-12-08T14:36:54.029Z",
+ "fetched": "2026-12-09T16:56:36.420Z",
  "events": [
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-08T01:34:05",
-   "IsApproximateTime": false,
-   "Height": 1.3766424136001336,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-08T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-08T06:57:08",
-   "IsApproximateTime": false,
-   "Height": 4.271655646456756,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-08T00:00:00"
-  },
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-08T13:55:43.333",
-   "IsApproximateTime": false,
-   "Height": 1.3571448803316268,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-08T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-08T19:15:13.533",
-   "IsApproximateTime": false,
-   "Height": 4.200550698355211,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-08T00:00:00"
-  },
   {
    "EventType": "LowWater",
    "DateTime": "2026-12-09T02:15:05",
@@ -254,6 +218,42 @@
    "IsApproximateHeight": false,
    "Filtered": false,
    "Date": "2026-12-14T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2026-12-15T05:27:26.667",
+   "IsApproximateTime": false,
+   "Height": 1.7570032468280636,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-15T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-15T11:07:44",
+   "IsApproximateTime": false,
+   "Height": 3.879064193075243,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-15T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2026-12-15T17:55:00",
+   "IsApproximateTime": false,
+   "Height": 1.7602292338554941,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-15T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-15T23:28:00",
+   "IsApproximateTime": false,
+   "Height": 3.581921243484708,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-15T00:00:00"
   }
  ]
 }
