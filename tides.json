@@ -1,44 +1,8 @@
 {
  "station": "Port Cardigan",
  "id": "0489",
- "fetched": "2026-12-14T19:32:21.086Z",
+ "fetched": "2026-12-15T23:22:07.123Z",
  "events": [
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-14T04:54:43.167",
-   "IsApproximateTime": false,
-   "Height": 1.6206468979043402,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-14T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-14T10:25:04",
-   "IsApproximateTime": false,
-   "Height": 4.035526235588118,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-14T00:00:00"
-  },
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-14T17:18:50",
-   "IsApproximateTime": false,
-   "Height": 1.6295479616971558,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-14T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-14T22:44:16",
-   "IsApproximateTime": false,
-   "Height": 3.741678134732118,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-14T00:00:00"
-  },
   {
    "EventType": "LowWater",
    "DateTime": "2026-12-15T05:27:26.667",
@@ -245,6 +209,33 @@
    "IsApproximateHeight": false,
    "Filtered": false,
    "Date": "2026-12-20T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-21T04:42:51.2",
+   "IsApproximateTime": false,
+   "Height": 3.8166464195032606,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-21T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2026-12-21T11:26:31.667",
+   "IsApproximateTime": false,
+   "Height": 1.6382467495250634,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-21T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2026-12-21T17:10:28.067",
+   "IsApproximateTime": false,
+   "Height": 4.042772340718789,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2026-12-21T00:00:00"
   }
  ]
 }
