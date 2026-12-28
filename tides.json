@@ -1,44 +1,8 @@
 {
  "station": "Port Cardigan",
  "id": "0489",
- "fetched": "2026-12-27T10:27:53.145Z",
+ "fetched": "2026-12-28T11:46:56.170Z",
  "events": [
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-27T04:27:09.3",
-   "IsApproximateTime": false,
-   "Height": 0.7433338888346515,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-27T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-27T09:45:36",
-   "IsApproximateTime": false,
-   "Height": 4.912997050426834,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-27T00:00:00"
-  },
-  {
-   "EventType": "LowWater",
-   "DateTime": "2026-12-27T16:55:34.85",
-   "IsApproximateTime": false,
-   "Height": 0.6837892629326789,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-27T00:00:00"
-  },
-  {
-   "EventType": "HighWater",
-   "DateTime": "2026-12-27T22:15:28",
-   "IsApproximateTime": false,
-   "Height": 4.588259243348224,
-   "IsApproximateHeight": false,
-   "Filtered": false,
-   "Date": "2026-12-27T00:00:00"
-  },
   {
    "EventType": "LowWater",
    "DateTime": "2026-12-28T05:07:38.333",
@@ -245,6 +209,42 @@
    "IsApproximateHeight": false,
    "Filtered": false,
    "Date": "2027-01-02T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2027-01-03T04:05:42.5",
+   "IsApproximateTime": false,
+   "Height": 3.4318878160163373,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2027-01-03T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2027-01-03T10:40:58.333",
+   "IsApproximateTime": false,
+   "Height": 2.0004692454748754,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2027-01-03T00:00:00"
+  },
+  {
+   "EventType": "HighWater",
+   "DateTime": "2027-01-03T16:34:17",
+   "IsApproximateTime": false,
+   "Height": 3.4867339341691617,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2027-01-03T00:00:00"
+  },
+  {
+   "EventType": "LowWater",
+   "DateTime": "2027-01-03T23:20:50",
+   "IsApproximateTime": false,
+   "Height": 1.9271130020939986,
+   "IsApproximateHeight": false,
+   "Filtered": false,
+   "Date": "2027-01-03T00:00:00"
   }
  ]
 }
